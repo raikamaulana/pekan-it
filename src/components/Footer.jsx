@@ -257,6 +257,22 @@ export default function Footer() {
                                         </li>
                                         <li>
                                             <Link
+                                                href="https://himtika.cs.unsika.ac.id/corporation/"
+                                                target="_blank"
+                                                className="inline-block text-base mb-4 hover:scale-125 hover:text-[#00D4FF] antialiased transform will-change-transform origin-left transition-all duration-500"
+                                                >Corporation
+                                            </Link>
+                                        </li>
+                                        <li>
+                                            <Link
+                                                href="https://himtika.cs.unsika.ac.id/media-partner/"
+                                                target="_blank"
+                                                className="inline-block text-base mb-4 hover:scale-125 hover:text-[#00D4FF] antialiased transform will-change-transform origin-left transition-all duration-500"
+                                                >Media Partner
+                                            </Link>
+                                        </li>
+                                        <li>
+                                            <Link
                                                 href="https://himtika.cs.unsika.ac.id/hikode/"
                                                 target="_blank"
                                                 className="inline-block text-base mb-4 hover:scale-125 hover:text-[#00D4FF] antialiased transform will-change-transform origin-left transition-all duration-500"
@@ -269,14 +285,6 @@ export default function Footer() {
                                                 target="_blank"
                                                 className="inline-block text-base mb-4 hover:scale-125 hover:text-[#00D4FF] antialiased transform will-change-transform origin-left transition-all duration-500"
                                                 >Kalender
-                                            </Link>
-                                        </li>
-                                        <li>
-                                            <Link
-                                                href="https://himtika.cs.unsika.ac.id/corporation/"
-                                                target="_blank"
-                                                className="inline-block text-base mb-4 hover:scale-125 hover:text-[#00D4FF] antialiased transform will-change-transform origin-left transition-all duration-500"
-                                                >Corporation
                                             </Link>
                                         </li>
                                         <li>

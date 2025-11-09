@@ -7,10 +7,10 @@ export default function OurAvatar() {
         <>
         <section className="pb-28 pt-17 md:pt-25 lg:pt-28 sm:px-16 lg:px-20 bg-mainBlack transition-all duration-500 font-oxanium relative">
             <div className="text-center">
-                <h1 className="text-white inline font-semibold text-5xl md:text-6xl xl:text-7xl selection:bg-purple-900 selection:text-white text-center relative shadow-text">
+                <h1 className="text-white inline font-semibold text-4xl md:text-6xl xl:text-7xl selection:bg-purple-900 selection:text-white text-center relative shadow-text">
                     Meet Our
                 </h1>
-                <h1 className="w-fit inline selection:bg-purple-900 selection:text-white font-semibold text-6xl md:text-7xl bg-gradient-to-r from-[#402DAE] to-[#BD63D1] bg-clip-text text-transparent drop-shadow-text"> Avatar</h1>
+                <h1 className="w-fit block mx-auto md:inline selection:bg-purple-900 selection:text-white font-semibold text-5xl md:text-7xl bg-gradient-to-r from-[#402DAE] to-[#BD63D1] bg-clip-text text-transparent drop-shadow-text"> Avatar</h1>
             </div>
             <div className="mt-24 relative selection:bg-purple-900 selection:text-white">
                 <div className='relative mx-auto max-w-72 sm:max-w-xs md:max-w-sm lg:max-w-md xl:max-w-[542px]'>
@@ -64,7 +64,7 @@ export default function OurAvatar() {
                     </div>
                     <div className='absolute bottom-21 -left-5 sm:bottom-30 sm:-left-25 md:bottom-35 md:-left-34 lg:bottom-42 lg:-left-49 xl:bottom-50 xl:-left-55 font-semibold text-5xl transition-all duration-500'>
                         <h1 className='text-white text-xl sm:text-3xl md:text-4xl xl:text-5xl'>Burung</h1>
-                        <p className='w-1/2 sm:w-auto leading-6 mt-1 bg-gradient-to-r from-[#6a58cc] to-[#BD63D1] bg-clip-text text-transparent text-lg sm:text-lg md:text-2xl xl:text-4xl'>Semangat kebebasan <span className='block'>berkarya</span></p>
+                        <p className='w-1/2 sm:w-auto leading-6 sm:leading-none mt-1 bg-gradient-to-r from-[#6a58cc] to-[#BD63D1] bg-clip-text text-transparent text-lg sm:text-lg md:text-2xl xl:text-4xl'>Semangat kebebasan <span className='block'>berkarya</span></p>
                     </div>
                     {/* Burung */}
                     {/* Circuit */}

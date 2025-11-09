@@ -14,14 +14,14 @@ export default function Footer() {
                             <div className="font-oxanium">
                                 <div className="flex flex-col justify-center items-center gap-4 mb-3">
                                     <img src="/logo/logo-pekan-it.png" alt="Logo Pekan IT" width="120" className="select-none" />
-                                    <h2 className="font-[Plus Jakarta Sans] tracking-wide font-semibold text-white text-6xl lg:text-5xl leading-none">
+                                    <h2 className="tracking-wide font-semibold text-white text-4xl lg:text-5xl leading-none">
                                     Pekan IT
                                     </h2>
                                 </div>
                                 <div className="flex items-center justify-between mb-5">
                                     {/* <!-- Instagram --> */}
                                     <Link
-                                    href="https://www.instagram.com/himtika_unsika?igsh=MTRzbWU4Zm5tYXFrZg=="
+                                    href="https://www.instagram.com/pekanit_unsika"
                                     target="_blank"
                                     className="w-10 h-10 mr-3 rounded-full flex justify-center items-center bg-white/20 text-white hover:bg-linear-180/oklch hover:from-[#00D4FF] hover:to-[#BD63D1] hover:text-white hover:border-none"
                                     >
@@ -40,8 +40,8 @@ export default function Footer() {
                                     </Link>
 
                                     {/* <!-- Twitter/X --> */}
-                                    <Link
-                                    href="https://twitter.com/yuukiseira"
+                                    {/* <Link
+                                    href="https://twitter.com/"
                                     target="_blank"
                                     className="w-10 h-10 mr-3 rounded-full flex justify-center items-center bg-white/20 text-white hover:bg-linear-180/oklch hover:from-[#00D4FF] hover:to-[#BD63D1] hover:text-white hover:border-none"
                                     >
@@ -56,11 +56,11 @@ export default function Footer() {
                                         <title>X HIMTIKA</title>
                                         <path d="M18.3265 1.90405H21.7L14.33 10.3276L23 21.7901H16.2115L10.894 14.8381L4.81 21.7901H1.4345L9.3175 12.7801L1 1.90405H7.961L12.7675 8.25855L18.3265 1.90405ZM17.1425 19.7701H19.0115L6.9455 3.81705H4.9395L17.1425 19.7701Z" />
                                     </svg>
-                                    </Link>
+                                    </Link> */}
 
                                     {/* <!-- Linkedin --> */}
                                     <Link
-                                    href="https://discord.gg/DktnzVEK"
+                                    href="https://www.linkedin.com/company/himtika/"
                                     target="_blank"
                                     className="w-10 h-10 mr-3 rounded-full flex justify-center items-center bg-white/20 text-white hover:bg-linear-180/oklch hover:from-[#00D4FF] hover:to-[#BD63D1] hover:text-white hover:border-none"
                                     >
@@ -82,7 +82,7 @@ export default function Footer() {
 
                                     {/* -- YouTube -- */}
                                     <Link
-                                    href="https://youtube.com/Ardhianzy"
+                                    href="https://www.youtube.com/@himtikaofficial4428"
                                     target="_blank"
                                     className="w-10 h-10 mr-3 rounded-full flex justify-center items-center bg-white/20 text-white hover:bg-linear-180/oklch hover:from-[#00D4FF] hover:to-[#BD63D1] hover:text-white hover:border-none"
                                     >
@@ -102,7 +102,7 @@ export default function Footer() {
 
                                     {/* <!-- Tiktok --> */}
                                     <Link
-                                    href="https://tiktok.com/@yuukiraito"
+                                    href="https://www.tiktok.com/@himtika_unsika"
                                     target="_blank"
                                     className="w-10 h-10 rounded-full flex justify-center items-center bg-white/20 text-white hover:bg-linear-180/oklch hover:from-[#00D4FF] hover:to-[#BD63D1] hover:text-white hover:border-none"
                                     >
@@ -132,7 +132,7 @@ export default function Footer() {
                             {/* kolom 1 */}
                             <div className="w-full mb-8 font-[Plus Jakarta Sans] text-white flex justify-center sm:justify-start lg:justify-start transition-all duration-500 z-2">
                                 <div>
-                                    <h3 className="font-bold text-white text-xl mb-6">
+                                    <h3 className="font-oxanium font-bold text-white text-xl mb-4">
                                     Media
                                     </h3>
                                     <ul className="text-base">
@@ -170,7 +170,7 @@ export default function Footer() {
                             {/* kolom 2 */}
                             <div className="w-full mb-8 font-[Plus Jakarta Sans] text-white flex justify-center transition-all duration-500 z-2">
                                 <div>
-                                    <h3 className="font-bold text-white text-xl mb-6">Event</h3>
+                                    <h3 className="font-oxanium font-bold text-white text-xl mb-4">Event</h3>
                                     <ul className="text-base">
                                         <li>
                                             <Link
@@ -206,7 +206,8 @@ export default function Footer() {
                                         </li>
                                         <li>
                                             <Link
-                                                href="https://himtika.cs.unsika.ac.id/pekan_it/"
+                                                href="https://himtika.cs.unsika.ac.id/pekan-it/"
+                                                target="_blank"
                                                 className="inline-block text-base mb-4 hover:scale-125 hover:text-[#00D4FF] antialiased transform will-change-transform origin-left transition-all duration-500"
                                                 >PEKAN IT
                                             </Link>
@@ -214,6 +215,7 @@ export default function Footer() {
                                         <li>
                                             <Link
                                                 href="https://himtika.cs.unsika.ac.id/lkmmpd/"
+                                                target="_blank"
                                                 className="inline-block text-base mb-4 hover:scale-125 hover:text-[#00D4FF] antialiased transform will-change-transform origin-left transition-all duration-500"
                                                 >LKMM-PD
                                             </Link>
@@ -221,6 +223,7 @@ export default function Footer() {
                                         <li>
                                             <Link
                                                 href="https://himtika.cs.unsika.ac.id/diesnatalis/"
+                                                target="_blank"
                                                 className="inline-block text-base mb-4 hover:scale-125 hover:text-[#00D4FF] antialiased transform will-change-transform origin-left transition-all duration-500"
                                                 >Diesnatalis
                                             </Link>
@@ -228,6 +231,7 @@ export default function Footer() {
                                         <li>
                                             <Link
                                                 href="https://himtika.cs.unsika.ac.id/it-bootcamp/"
+                                                target="_blank"
                                                 className="inline-block text-base mb-4 hover:scale-125 hover:text-[#00D4FF] antialiased transform will-change-transform origin-left transition-all duration-500"
                                                 >IT Bootcamp
                                             </Link>
@@ -239,13 +243,14 @@ export default function Footer() {
                             {/* kolom 3 */}
                             <div className="w-full mb-8 font-[Plus Jakarta Sans] text-white flex justify-center sm:justify-end lg:justify-end transition-all duration-500 z-2">
                                 <div>
-                                    <h3 className="font-bold text-white text-xl mb-6">
+                                    <h3 className="font-oxanium font-bold text-white text-xl mb-4">
                                     Aplikasi Publik
                                     </h3>
                                     <ul className="text-base">
                                         <li>
                                             <Link
                                                 href="https://himtalks.vercel.app/himtalks"
+                                                target="_blank"
                                                 className="inline-block text-base mb-4 hover:scale-125 hover:text-[#00D4FF] antialiased transform will-change-transform origin-left transition-all duration-500"
                                                 >HIMTALKS
                                             </Link>
@@ -253,13 +258,15 @@ export default function Footer() {
                                         <li>
                                             <Link
                                                 href="https://himtika.cs.unsika.ac.id/hikode/"
+                                                target="_blank"
                                                 className="inline-block text-base mb-4 hover:scale-125 hover:text-[#00D4FF] antialiased transform will-change-transform origin-left transition-all duration-500"
                                                 >Hikode
                                             </Link>
                                         </li>
                                         <li>
                                             <Link
-                                                href="https://himtika.cs.unsika.ac.id/kalendar/"
+                                                href="https://himtika.cs.unsika.ac.id/"
+                                                target="_blank"
                                                 className="inline-block text-base mb-4 hover:scale-125 hover:text-[#00D4FF] antialiased transform will-change-transform origin-left transition-all duration-500"
                                                 >Kalender
                                             </Link>
@@ -267,20 +274,23 @@ export default function Footer() {
                                         <li>
                                             <Link
                                                 href="https://himtika.cs.unsika.ac.id/corporation/"
+                                                target="_blank"
                                                 className="inline-block text-base mb-4 hover:scale-125 hover:text-[#00D4FF] antialiased transform will-change-transform origin-left transition-all duration-500"
                                                 >Corporation
                                             </Link>
                                         </li>
                                         <li>
                                             <Link
-                                                href="#game"
+                                                href="https://himtika.cs.unsika.ac.id/"
+                                                target="_blank"
                                                 className="inline-block text-base mb-4 hover:scale-125 hover:text-[#00D4FF] antialiased transform will-change-transform origin-left transition-all duration-500"
                                                 >Studio IT
                                             </Link>
                                         </li>
                                         <li>
                                             <Link
-                                                href="https://himtika.cs.unsika.ac.id/dosen/"
+                                                href="https://himtika.cs.unsika.ac.id/"
+                                                target="_blank"
                                                 className="inline-block text-base mb-4 hover:scale-125 hover:text-[#00D4FF] antialiased transform will-change-transform origin-left transition-all duration-500"
                                                 >Profil Tenaga Pendidik
                                             </Link>

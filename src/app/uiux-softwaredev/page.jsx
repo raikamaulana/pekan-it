@@ -1,11 +1,11 @@
-import Uiuxsoftdev from "@/components/uiuxsoftdev/Uiuxsoftdev";
-import Hero from "@/components/Hero";
+import PenutupanUiuxsoftdev from "@/components/uiuxsoftdev/PenutupanUiuxsoftdev";
 
 export default function Home() {
   return (
     <>
-      <Hero heading="Daftar Lomba" category="UI/UX & Software Development" />
-      <Uiuxsoftdev />
+      {/* <Hero heading="Daftar Seminar" category="dan Workshop" />
+      <Seminar /> */}
+      <PenutupanUiuxsoftdev />
     </>
   );
 }

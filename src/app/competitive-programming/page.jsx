@@ -1,11 +1,11 @@
-import Compe from "@/components/competitive/Compe";
-import Hero from "@/components/Hero";
+import PenutupanCompe from "@/components/competitive/PenutupanCompe";
 
 export default function Home() {
   return (
     <>
-      <Hero heading="Daftar Lomba" category="Competitive Programming" />
-      <Compe />
+      {/* <Hero heading="Daftar Seminar" category="dan Workshop" />
+      <Seminar /> */}
+      <PenutupanCompe />
     </>
   );
 }

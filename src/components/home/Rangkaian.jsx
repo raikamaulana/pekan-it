@@ -14,11 +14,11 @@ export default function Rangkaian() {
                 className="absolute w-full left-0 top-0 z-1 select-none"
             />
             <div className="relative z-2">
-                <h1 className="text-white font-semibold text-5xl sm:text-6xl md:text-7xl text-purple transition-all duration-500 selection:bg-purple-900 relative z-2 shadow-text">
+                <h1 className="text-white font-semibold text-[40px] sm:text-5xl md:text-6xl lg:text-7xl text-purple transition-all duration-500 selection:bg-purple-900 relative z-2 shadow-text leading-10 sm:leading-none">
                     Rangkaian Kegiatan,
                 </h1>
                 <h1 className="block w-fit font-semibold mt-3 md:mt-2 lg:mt-1 xl:mt-0 text-4xl sm:text-5xl md:text-6xl xl:text-7xl bg-gradient-to-r from-[#402DAE] to-[#BD63D1] bg-clip-text text-transparent relative z-2 drop-shadow-text selection:bg-purple-900 selection:text-white"> Dalam Pekan IT.</h1>
-                <p className="text-xl md:text-2xl text-white leading-6 sm:leading-7 mt-10 max-w-5xl transition-all duration-500 selection:bg-purple-900 relative z-2">
+                <p className="text-lg sm:text-xl md:text-2xl text-white leading-6 sm:leading-7 mt-6 sm:mt-10 max-w-5xl transition-all duration-500 selection:bg-purple-900 relative z-2">
                     Jelajahi rangkaian workshop inovatif, seminar inspiratif, dan kompetisi menantang yang akan memacu kreativitas serta mengasah kemampuanmu!
                 </p>
             </div>

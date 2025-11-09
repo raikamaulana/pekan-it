@@ -225,24 +225,6 @@ export default function Header() {
                                     />
                                 </motion.button>
                                 </MotionConfig>
-
-                            // <button
-                            // onClick={toggleNavbar}
-                            // id="hamburger"
-                            // name="hamburger"
-                            // type="button"
-                            // className="block lg:hidden"
-                            // >
-                            //     <span
-                            //         className={`sm:w-[30px] sm:my-[6px] w-7 h-[3px] my-[5px] rounded-full block bg-white origin-top-left transition duration-500 ease-in-out ${isOpen ? "rotate-45 translate-x-2 -translate-y-[2px]" : ""}`}
-                            //     ></span>
-                            //     <span
-                            //         className={`sm:w-[30px] sm:my-[6px] w-7 h-[3px] my-[5px] rounded-full block bg-white transition duration-500 ease-in-out ${isOpen ? "scale-0" : ""}`} 
-                            //     ></span>
-                            //     <span
-                            //         className={`sm:w-[30px] sm:my-[6px] w-7 h-[3px] my-[5px] rounded-full block bg-white origin-bottom-left transition duration-500 ease-in-out ${isOpen ? "-rotate-45 translate-x-2" : ""}`}
-                            //     ></span>
-                            // </button>   
                         )}
 
                         {/* Navbar Mode Mobile */}
@@ -322,10 +304,10 @@ export default function Header() {
                                                             {menu.subMenu.map(({ name, icon: Icon, url }) => (
                                                             <li key={name}
                                                             >
-                                                                <a href={url} className="p-2 ml-4 sm:pl-6 md:pl-8 text-[15px] flex items-center hover:bg-white/5 rounded-md gap-x-5 cursor-pointer">
+                                                                <Link href={url} className="p-2 ml-4 sm:pl-6 md:pl-8 text-[15px] flex items-center hover:bg-white/5 rounded-md gap-x-5 cursor-pointer">
                                                                     {Icon && <Icon size={17} />}
                                                                     {name}
-                                                                </a>
+                                                                </Link>
                                                             </li>
                                                             ))}
                                                         </motion.ul>

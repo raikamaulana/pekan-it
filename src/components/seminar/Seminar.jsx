@@ -67,7 +67,7 @@ export default function Seminar() {
                 .then(response => response.json())
                 .then(data => {
                 if (data.result === 'success') {
-                    alert("Terima kasih! Formulir Anda telah berhasil dikirim.");
+                    alert("Terima kasih! Formulir Anda telah berhasil dikirim. Setelah Klik 'Ok', tunggu sampai berpindah halaman untuk bergabung ke dalam Grup Whatsapp.");
                     const jenisKegiatan = 'seminar';
                     setTimeout(() => {
                     // window.location.href = `/Terimakasih?jenis=${encodeURIComponent(jenisKegiatan)}`;
@@ -219,15 +219,15 @@ export default function Seminar() {
                             <div className="z-1 flex flex-col gap-6 sm:gap-7 lg:gap-8 w-full items-center max-w-[1000px] text-white">
                                 <span className="w-full flex flex-col gap-2 sm:gap-3 lg:gap-4">
                                     <label htmlFor="Nama" className="text-lg sm:text-xl lg:text-2xl">Nama Lengkap</label>
-                                    <input type="text" name="nama" id="Nama" required className='rounded-full w-full border-none bg-white text-black text-lg sm:text-xl lg:text-2xl font-medium px-4 py-3 sm:px-5 sm:py-4 lg:px-6 lg:py-4 placeholder:text-slate-300 hover:placeholder:text-slate-400 placeholder:italic focus:ring-3 md:focus:ring-4 focus:ring-[#BD63D1] focus:outline-none transition-all duration-300' />
+                                    <input type="text" name="nama" id="Nama" placeholder="Light Yagami" required className='rounded-full w-full border-none bg-white text-black text-lg sm:text-xl lg:text-2xl font-medium px-4 py-3 sm:px-5 sm:py-4 lg:px-6 lg:py-4 placeholder:text-slate-300 hover:placeholder:text-slate-400 placeholder:italic focus:ring-3 md:focus:ring-4 focus:ring-[#BD63D1] focus:placeholder:text-purple-400 focus:outline-none transition-all duration-300' />
                                 </span>
                                 <span className="w-full flex flex-col gap-2 sm:gap-3 lg:gap-4">
                                     <label htmlFor="Instansi" className="text-lg sm:text-xl lg:text-2xl">Asal Instansi :</label>
-                                    <input type="text" name="instansi" id="Instansi" required className='rounded-full w-full border-none bg-white text-black text-lg sm:text-xl lg:text-2xl font-medium px-4 py-3 sm:px-5 sm:py-4 lg:px-6 lg:py-4 placeholder:text-slate-300 hover:placeholder:text-slate-400 placeholder:italic focus:ring-3 md:focus:ring-4 focus:ring-[#BD63D1] focus:outline-none transition-all duration-300' />
+                                    <input type="text" name="instansi" id="Instansi" placeholder="Universitas Singaperbangsa Karawang" required className='rounded-full w-full border-none bg-white text-black text-lg sm:text-xl lg:text-2xl font-medium px-4 py-3 sm:px-5 sm:py-4 lg:px-6 lg:py-4 placeholder:text-slate-300 hover:placeholder:text-slate-400 placeholder:italic focus:ring-3 md:focus:ring-4 focus:ring-[#BD63D1] focus:placeholder:text-purple-400 focus:outline-none transition-all duration-300' />
                                 </span>
                                 <span className="w-full flex flex-col gap-2 sm:gap-3 lg:gap-4">
                                     <label htmlFor="NoTelepon" className="text-lg sm:text-xl lg:text-2xl">No. WhatsApp :</label>
-                                    <input type="text" name="no_telepon" id="NoTelepon" required className='rounded-full w-full border-none bg-white text-black text-lg sm:text-xl lg:text-2xl font-medium px-4 py-3 sm:px-5 sm:py-4 lg:px-6 lg:py-4 placeholder:text-slate-300 hover:placeholder:text-slate-400 placeholder:italic focus:ring-3 md:focus:ring-4 focus:ring-[#BD63D1] focus:outline-none transition-all duration-300' />
+                                    <input type="text" name="no_telepon" id="NoTelepon" placeholder="0895xxxxxxxx" required className='rounded-full w-full border-none bg-white text-black text-lg sm:text-xl lg:text-2xl font-medium px-4 py-3 sm:px-5 sm:py-4 lg:px-6 lg:py-4 placeholder:text-slate-300 hover:placeholder:text-slate-400 placeholder:italic focus:ring-3 md:focus:ring-4 focus:ring-[#BD63D1] focus:placeholder:text-purple-400 focus:outline-none transition-all duration-300' />
                                 </span>
                             </div>
                         </div>
@@ -267,7 +267,7 @@ export default function Seminar() {
                                         </svg>
                                         Pilih File
                                     </label>
-                                    <span id="upload-success-story" className="upload-success" style={{display: "none"}}>
+                                    <span id="upload-success-story" className="ml-4 text-2xl text-green-500 font-semibold" style={{display: "none"}}>
                                         ✅ Berhasil diunggah!
                                     </span>
                                     <button type="button" id="change-file-button-story" className="change-file-btn" style={{display: "none"}}>

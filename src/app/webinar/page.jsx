@@ -1,11 +1,11 @@
-import Webinar from "@/components/webinar/Webinar";
-import Hero from "@/components/Hero";
+import PenutupanWebinar from "@/components/webinar/PenutupanWebinar";
 
 export default function Home() {
   return (
     <>
-      <Hero heading="Daftar Webinar" category="" />
-      <Webinar />
+      {/* <Hero heading="Daftar Webinar" category="" />
+      <Webinar /> */}
+      <PenutupanWebinar />
     </>
   );
 }

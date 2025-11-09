@@ -32,7 +32,7 @@ export default function Timeline() {
     return (
         <>
         <section className="pb-28 pt-32 sm:pt-40 md:pt-48 px-6 sm:px-16 lg:px-18 bg-mainBlack transition-all duration-500 font-oxanium relative selection:bg-purple-900 selection:text-white">
-            <h1 className="text-white font-semibold text-6xl md:text-7xl text-center transition-all duration-500 selection:bg-purple-900 relative z-2 shadow-text">
+            <h1 className="text-white font-semibold text-5xl md:text-6xl lg:text-7xl text-center transition-all duration-500 selection:bg-purple-900 relative z-2 shadow-text">
                 Timeline <span className='block md:inline'>Pekan IT</span>
             </h1>
             <h2 className="text-base mt-15 md:mt-0 mb-1 md:hidden bg-gradient-to-r from-[#00D4FF] to-[#BD63D1] bg-clip-text text-transparent font-medium italic text-center">scroll x to see more tabs</h2>

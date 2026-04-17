@@ -39,22 +39,12 @@ export default function DesktopMenu({ menu }) {
   return (
     <motion.li
       className="group/link relative"
-      // onHoverStart={() => {
-      //   toggleHoverMenu();
-      // }}
-      // onHoverEnd={toggleHoverMenu}
       onMouseEnter={() => {
           setIsHover(menu.name)
       }}
       onMouseLeave={() => setIsHover(null)}
       key={menu.name}
     >
-      {/* <span className={`menu-link flex font-light items-center gap-1 cursor-pointer px-3 py-4 rounded-xl relative ${isHover? "active" : ""}`} >
-        {menu.name}
-        {hasSubMenu && (
-          <ChevronDown className="mt-[0.6px] group-hover/link:rotate-180 duration-600" />
-        )}
-      </span> */}
       {menu.url && !hasSubMenu ? (
         <Link 
             href={menu.url} 
@@ -73,7 +63,6 @@ export default function DesktopMenu({ menu }) {
         <motion.div
           className="absolute top-[4.2rem] p-2 rounded-[6px] origin-[50%_-170px] backdrop-blur bg-black/30 w-max max-w-[500px]"
           initial="exit"
-          // animate={isHover ? "enter" : "exit"}
           animate={isThisHover ? "enter" : "exit"}
           variants={subMenuAnimate}
         >

@@ -15,42 +15,29 @@ export const Menus = [
     },
     {
         name: "Daftar Lomba",
-        // subMenuHeading: ["Seminar", "Webinar"],
         subMenu: [
-            {
-                name: "Competitive Programming",
+            {   name: "Competitive Programming",
                 url: "/competitive-programming",
-                icon: Code,
-            },
-            {
-                name: "UI/UX Design",
+                icon: Code, },
+            {   name: "UI/UX Design",
                 url: "/uiux-softwaredev",
-                icon: Frame,
-            },
-            {
-                name: "Software Development",
+                icon: Frame, },
+            {   name: "Software Development",
                 url: "/uiux-softwaredev",
-                icon: FaLaptopCode,
-            },
-        ],
-        gridCols: 1,
+                icon: FaLaptopCode, },
+        ], gridCols: 1,
     },
     {
         name: "Daftar Kegiatan",
-        // subMenuHeading: ["Seminar", "Webinar"],
         subMenu: [
-            {
-                name: "Seminar",
+            {   name: "Seminar",
                 url: "/seminar-workshop",
-                icon: Speech,
-            },
-            {
-                name: "Webinar",
+                icon: Speech, },
+            {   name: "Webinar",
                 url: "/webinar",
                 icon: Monitor,
             }
-        ],
-        gridCols: 1,
+        ], gridCols: 1,
     },
 ];
 
